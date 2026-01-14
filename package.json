@@ -1,0 +1,25 @@
+{
+  "name": "wifi-share-electron",
+  "version": "1.0.0",
+  "description": "App para compartir credenciales WiFi via QR",
+  "main": "electron/main.js",
+  "author": "WiFi Share Team",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "electron"
+    ]
+  }
+}

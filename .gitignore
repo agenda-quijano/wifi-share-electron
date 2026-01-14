@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output (except zip files)
+dist/*
+!dist/*.zip
+
+# Electron cache
+.electron/
+out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Temporal files
+*.tmp
+*.bak

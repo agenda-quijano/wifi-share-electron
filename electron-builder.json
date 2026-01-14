@@ -1,0 +1,23 @@
+{
+  "appId": "com.wifishare.app",
+  "productName": "WiFi Share",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "electron/**/*",
+    "src/**/*"
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "src/assets/icons/icon.ico"
+  },
+  "mac": {
+    "target": "dmg",
+    "icon": "src/assets/icons/icon.icns"
+  },
+  "linux": {
+    "target": "AppImage",
+    "icon": "src/assets/icons/icon.png"
+  }
+}
